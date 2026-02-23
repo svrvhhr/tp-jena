@@ -1,0 +1,6 @@
+@prefix ex: <http://data.bnf.fr/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+ex:work/les_miserables
+  dcterms:title "Les Misérables" ;
+  dcterms:creator ex:author/victor_hugo .
